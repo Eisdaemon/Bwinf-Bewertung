@@ -35,19 +35,15 @@
     "OfferToSaveLogins": false,
     "OfferToSaveLoginsDefault": false,
     "PasswordManagerEnabled":  false,
-    "PDFjs": {
-      "Enabled": false,
-      "EnablePermissions": false
-    },
     "Permissions": {
       "Camera": {
-        "Allow": ["share.bwinf.de","chat.bwinf.de"]
+        "Allow": ["https://share.bwinf.de","https://chat.bwinf.de"]
       },
       "Microphone": {
-        "Allow": ["share.bwinf.de","chat.bwinf.de"]
+        "Allow": ["https://share.bwinf.de","https://chat.bwinf.de"]
       },
       "ScreenShare": {
-        "Allow": ["share.bwinf.de","chat.bwinf.de"]
+        "Allow": ["https://share.bwinf.de","https://chat.bwinf.de"]
       }
     },
     "PostQuantumKeyAgreementEnabled": true,
@@ -56,6 +52,10 @@
       "ImportEnterpriseRoots": false
     },
     "Preferences": {
+      "pdfjs.enableScripting": {
+        "Value": false,
+        "Status": "locked"
+      },
       "security.disable_button.openCertManager": {
         "Value": true,
         "Status": "locked"
