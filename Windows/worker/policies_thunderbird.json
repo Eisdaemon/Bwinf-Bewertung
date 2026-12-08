@@ -16,8 +16,8 @@
       "ImportEnterpriseRoots": false
     },
     "Preferences": {
-      "pdfjs.disabled": {
-        "Value": true,
+      "pdfjs.enableScripting": {
+        "Value": false,
         "Status": "locked"
       },
       "mailnews.display.html_as": {
